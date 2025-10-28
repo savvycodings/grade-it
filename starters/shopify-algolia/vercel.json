@@ -1,0 +1,21 @@
+{
+  "framework": "nextjs",
+  "crons": [
+    {
+      "path": "/api/reviews/sync",
+      "schedule": "30 2 * * *"
+    },
+    {
+      "path": "/api/reviews/ai-summary",
+      "schedule": "0 0 * * 1"
+    },
+    {
+      "path": "/api/cron/sync-sets",
+      "schedule": "0 0 * * 0"
+    },
+    {
+      "path": "/api/cron/record-prices",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}

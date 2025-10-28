@@ -1,0 +1,21 @@
+User-Agent: *
+Allow: /
+
+# Block all API routes from indexing
+Disallow: /api/
+
+# Block internal pages
+Disallow: /settings/
+Disallow: /*/draft
+
+# Block filtered/paginated URLs
+Disallow: /*?*page=
+Disallow: /*?*q=
+Disallow: /*?*minPrice=
+Disallow: /*?*maxPrice=
+Disallow: /*?*sortBy=
+Disallow: /*?*categories=
+Disallow: /*?*vendors=
+Disallow: /*?*tags=
+Disallow: /*?*colors=
+Disallow: /*?*sizes=

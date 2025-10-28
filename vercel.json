@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd starters/shopify-algolia && pnpm run build",
+  "devCommand": "cd starters/shopify-algolia && pnpm run dev",
+  "outputDirectory": "starters/shopify-algolia/.next"
+}
+
